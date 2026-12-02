@@ -383,7 +383,7 @@ export async function postTicketMenu(interaction) {
     .setColor(0x0049fd)
     .setTitle("PGraphix Studio | Ticket Center")
     .setDescription("If you wish to order a commission, order a product, or need support, this is the place to go! Select the desired ticket type from the dropdown menu!")
-    .setFooter({ text: "PG Studios" });
+    .setFooter({ text: "PGStudio" });
 
   await interaction.channel.send({ embeds: [embed], components: [ticketMenuRow()] });
   await interaction.reply({ content: "Ticket menu posted.", ephemeral: true });
